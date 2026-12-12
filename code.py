@@ -18,8 +18,7 @@ from aiogram.types import Message, CallbackQuery, InlineKeyboardMarkup, InlineKe
 # Переменные
 
 logging.basicConfig(level=logging.INFO)
-# bot = Bot(token='INSERT BOT TOKEN HERE. ВСТАВЬТЕ ТОКЕН СЮДА.')
-bot = Bot(token="9008855740:AAFQoliT1uhNDc0K8bbRT0yib9YbsDnFr1A")
+bot = Bot(token='INSERT BOT TOKEN HERE. ВСТАВЬТЕ ТОКЕН СЮДА.')
 dp=Dispatcher()
 rt=Router()
 
